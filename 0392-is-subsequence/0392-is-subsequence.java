@@ -12,8 +12,7 @@ class Solution {
             } else {
                 p2++;
             }
-        }
-        if (count == s.length()) return true;
-        return false;
+        }        
+        return count == s.length();
     }
 }
